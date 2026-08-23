@@ -16,7 +16,7 @@ const skillCards: SkillCardProps[] = [
     {
         eyebrow: '01 / Core',
         title: 'Backend & Arquitetura',
-        skills: ['C# .NET (Core, 6, 8 e 10)', 'Golang', 'Microsserviços', 'APIs REST', 'SOLID', 'Clean Code', 'TDD'],
+        skills: ['C# .NET (Core, 6, 8 e 10)', 'Golang', 'Microsserviços', 'APIs REST', 'SOLID', 'Clean Code', 'TDD', 'Mensageria', 'Observabilidade', 'CQRS', 'DDD', 'Event Sourcing'],
         icon: <Braces className="size-6" />,
         className: 'md:col-span-2 md:row-span-2',
         featured: true,
@@ -24,21 +24,21 @@ const skillCards: SkillCardProps[] = [
     {
         eyebrow: '02 / Operação',
         title: 'Cloud & DevOps',
-        skills: ['AWS (EC2, S3, Lambda)', 'Azure DevOps (CI/CD)', 'Docker', 'RabbitMQ e Redis'],
+        skills: ['AWS (EC2, S3, Lambda)', 'Azure DevOps (CI/CD)', 'Docker', 'Kubernetes', 'Aspire', 'RabbitMQ', 'Kafka', 'Redis'],
         icon: <Cloud className="size-6" />,
         className: 'md:col-span-2',
     },
     {
         eyebrow: '03 / Interface',
         title: 'Frontend',
-        skills: ['JavaScript', 'ReactJS', 'AngularJS'],
+        skills: ['JavaScript', 'ReactJS', 'AngularJS', 'JavaScript', 'TypeScript'],
         icon: <Boxes className="size-6" />,
         className: 'md:col-span-1',
     },
     {
         eyebrow: '04 / Dados',
         title: 'Bancos de Dados',
-        skills: ['SQL Server', 'Oracle SQL', 'MongoDB'],
+        skills: ['SQL Server', 'Oracle SQL', 'MongoDB', 'PostgreSQL', 'Redis', 'Cassandra', 'DynamoDB'],
         icon: <Database className="size-6" />,
         className: 'md:col-span-1',
     },
@@ -75,7 +75,7 @@ export function BentoSkills(): ReactElement {
                 <div className="mb-12 flex flex-col justify-between gap-6 border-t border-ink/15 pt-5 sm:flex-row sm:items-end">
                     <div>
                         <p className="font-mono text-xs uppercase tracking-[0.2em] text-ink/45">02 / Especialidades</p>
-                        <h2 className="mt-5 max-w-xl text-5xl font-extrabold leading-[0.9] tracking-[-0.07em] sm:text-7xl">Ferramentas para construir o próximo.</h2>
+                        <h2 className="mt-5 max-w-xl text-5xl font-extrabold leading-[0.9] tracking-[-0.07em] sm:text-7xl">Ferramentas para construir.</h2>
                     </div>
                     <p className="max-w-xs text-sm leading-[1.6] text-ink/55">Uma combinação prática de engenharia, produto e infraestrutura para transformar complexidade em sistemas confiáveis.</p>
                 </div>
