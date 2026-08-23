@@ -14,7 +14,7 @@ export function FeaturedProjects({ projects }: FeaturedProjectsProps): ReactElem
             <div className="mx-auto max-w-7xl">
                 <div className="mb-14 border-t border-ink/15 pt-5">
                     <p className="font-mono text-xs uppercase tracking-[0.2em] text-ink/45">04 / Projetos em destaque</p>
-                    <h2 className="mt-5 max-w-3xl text-5xl font-extrabold leading-[0.9] tracking-[-0.07em] sm:text-7xl">Arquitetura que resolve problemas reais.</h2>
+                    <h2 className="mt-5 max-w-3xl text-5xl font-extrabold leading-[0.9] tracking-[-0.07em] sm:text-7xl">Desafios Resolvidos.</h2>
                 </div>
                 <StaggerContainer className="grid gap-x-12 md:grid-cols-2" staggerDelay={0.26}>
                     {projects.map((project) => (

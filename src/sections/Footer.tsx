@@ -21,8 +21,9 @@ export function Footer(): ReactElement {
                 <FadeUp className="border-t border-white/15 pt-5">
                     <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/45">06 / Contato</p>
                     <h2 className="mt-8 max-w-5xl text-[clamp(3.5rem,9vw,9.5rem)] font-extrabold leading-[0.86] tracking-[-0.075em]">
-                        Vamos construir algo <span className="text-accent">juntos?</span>
+                        Vamos trocar uma <span className="text-accent">ideia?</span>
                     </h2>
+                    <p className="mt-8 max-w-2xl text-lg leading-[1.6] text-white/60 sm:text-xl">Quer discutir arquitetura de software, trocar experiências sobre o mercado financeiro ou apenas dizer um olá? Minha caixa de entrada está aberta.</p>
                 </FadeUp>
 
                 <nav aria-label="Links de contato" className="mt-16 flex flex-col gap-5 border-b border-white/15 pb-16 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-10 sm:gap-y-4">

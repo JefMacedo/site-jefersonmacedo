@@ -4,6 +4,10 @@ export interface Profile {
   intro: string;
   location: string;
   availability: string;
+  visionTitle: string;
+  visionText: string;
+  personalTitle: string;
+  personalText: string;
 }
 
 export interface Experience {
