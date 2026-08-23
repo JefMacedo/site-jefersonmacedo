@@ -22,7 +22,7 @@ export function Hero({ profile }: HeroProps): ReactElement {
                 </header>
 
                 <div className="grid flex-1 items-center gap-14 py-20 lg:grid-cols-[1.35fr_0.65fr] lg:gap-16 lg:py-24">
-                    <FadeUp>
+                    <FadeUp delay={0.1} >
                         <p className="mb-7 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-ink/55">
                             <span className="h-px w-8 bg-ink/40" />
                             {profile.role}
@@ -51,7 +51,7 @@ export function Hero({ profile }: HeroProps): ReactElement {
                         </div>
                     </FadeUp>
 
-                    <FadeUp delay={0.18} className="relative min-h-72 overflow-hidden bg-surface p-7 text-white sm:p-9">
+                    <FadeUp delay={0.3} className="relative min-h-72 overflow-hidden bg-surface p-7 text-white sm:p-9">
                         <div className="absolute right-0 top-0 h-32 w-32 translate-x-1/3 -translate-y-1/3 rounded-full border-[18px] border-accent" />
                         <div className="relative flex h-full flex-col justify-between gap-20">
                             <span className="font-mono text-xs uppercase tracking-[0.2em] text-white/45">01 / Sobre</span>

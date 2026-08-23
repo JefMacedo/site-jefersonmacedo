@@ -16,7 +16,7 @@ export function FeaturedProjects({ projects }: FeaturedProjectsProps): ReactElem
                     <p className="font-mono text-xs uppercase tracking-[0.2em] text-ink/45">04 / Projetos em destaque</p>
                     <h2 className="mt-5 max-w-3xl text-5xl font-extrabold leading-[0.9] tracking-[-0.07em] sm:text-7xl">Arquitetura que resolve problemas reais.</h2>
                 </div>
-                <StaggerContainer className="grid gap-x-12 md:grid-cols-2" staggerDelay={0.16}>
+                <StaggerContainer className="grid gap-x-12 md:grid-cols-2" staggerDelay={0.26}>
                     {projects.map((project) => (
                         <StaggerItem key={project.id} className="group border-b border-ink/15 py-8 first:border-t md:first:border-t-0 md:nth-[2]:border-t">
                             <div className="flex items-start justify-between gap-5">

@@ -13,7 +13,7 @@ export function StaggerItem({ children, className, ...props }: StaggerItemProps)
             opacity: 1,
             y: 0,
             transition: {
-                duration: shouldReduceMotion ? 0.15 : 0.8,
+                duration: shouldReduceMotion ? 0.15 : 1.8,
                 ease: [0.22, 1, 0.36, 1],
             },
         },

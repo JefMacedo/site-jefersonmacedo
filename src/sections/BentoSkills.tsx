@@ -79,7 +79,7 @@ export function BentoSkills(): ReactElement {
                     </div>
                     <p className="max-w-xs text-sm leading-[1.6] text-ink/55">Uma combinação prática de engenharia, produto e infraestrutura para transformar complexidade em sistemas confiáveis.</p>
                 </div>
-                <StaggerContainer className="grid auto-rows-[minmax(220px,auto)] gap-4 md:grid-cols-4" staggerDelay={0.16}>
+                <StaggerContainer className="grid auto-rows-[minmax(220px,auto)] gap-4 md:grid-cols-4" staggerDelay={0.26}>
                     {skillCards.map((card) => (
                         <StaggerItem key={card.title} className={card.className}>
                             <SkillCard {...card} className="h-full" />
