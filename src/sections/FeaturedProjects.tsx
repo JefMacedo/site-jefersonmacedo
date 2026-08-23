@@ -1,20 +1,11 @@
 import type { ReactElement } from 'react'
 import { ArrowUpRight } from 'lucide-react'
-import { motion, type Variants } from 'framer-motion'
 import type { Project } from '../types/portfolio'
+import { StaggerContainer } from '../components/animations/StaggerContainer'
+import { StaggerItem } from '../components/animations/StaggerItem'
 
 interface FeaturedProjectsProps {
     projects: Project[]
-}
-
-const listVariants: Variants = {
-    hidden: {},
-    visible: { transition: { staggerChildren: 0.12 } },
-}
-
-const itemVariants: Variants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] } },
 }
 
 export function FeaturedProjects({ projects }: FeaturedProjectsProps): ReactElement {
@@ -25,15 +16,9 @@ export function FeaturedProjects({ projects }: FeaturedProjectsProps): ReactElem
                     <p className="font-mono text-xs uppercase tracking-[0.2em] text-ink/45">04 / Projetos em destaque</p>
                     <h2 className="mt-5 max-w-3xl text-5xl font-extrabold leading-[0.9] tracking-[-0.07em] sm:text-7xl">Arquitetura que resolve problemas reais.</h2>
                 </div>
-                <motion.div
-                    variants={listVariants}
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true, amount: 0.2 }}
-                    className="grid gap-x-12 md:grid-cols-2"
-                >
+                <StaggerContainer className="grid gap-x-12 md:grid-cols-2" staggerDelay={0.16}>
                     {projects.map((project) => (
-                        <motion.article key={project.id} variants={itemVariants} className="group border-b border-ink/15 py-8 first:border-t md:first:border-t-0 md:nth-[2]:border-t">
+                        <StaggerItem key={project.id} className="group border-b border-ink/15 py-8 first:border-t md:first:border-t-0 md:nth-[2]:border-t">
                             <div className="flex items-start justify-between gap-5">
                                 <span className="font-mono text-xs text-ink/40">{project.id}</span>
                                 {project.link ? (
@@ -53,9 +38,9 @@ export function FeaturedProjects({ projects }: FeaturedProjectsProps): ReactElem
                                     </li>
                                 ))}
                             </ul>
-                        </motion.article>
+                        </StaggerItem>
                     ))}
-                </motion.div>
+                </StaggerContainer>
             </div>
         </section>
     )

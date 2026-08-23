@@ -1,5 +1,7 @@
 import type { ReactElement } from 'react'
 import { ArrowUpRight, Boxes, Braces, Cloud, Database } from 'lucide-react'
+import { StaggerContainer } from '../components/animations/StaggerContainer'
+import { StaggerItem } from '../components/animations/StaggerItem'
 
 interface SkillCardProps {
     eyebrow: string
@@ -77,9 +79,13 @@ export function BentoSkills(): ReactElement {
                     </div>
                     <p className="max-w-xs text-sm leading-[1.6] text-ink/55">Uma combinação prática de engenharia, produto e infraestrutura para transformar complexidade em sistemas confiáveis.</p>
                 </div>
-                <div className="grid auto-rows-[minmax(220px,auto)] gap-4 md:grid-cols-4">
-                    {skillCards.map((card) => <SkillCard key={card.title} {...card} />)}
-                </div>
+                <StaggerContainer className="grid auto-rows-[minmax(220px,auto)] gap-4 md:grid-cols-4" staggerDelay={0.16}>
+                    {skillCards.map((card) => (
+                        <StaggerItem key={card.title} className={card.className}>
+                            <SkillCard {...card} className="h-full" />
+                        </StaggerItem>
+                    ))}
+                </StaggerContainer>
             </div>
         </section>
     )

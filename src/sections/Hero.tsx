@@ -1,7 +1,7 @@
 import type { ReactElement } from 'react'
-import { motion } from 'framer-motion'
 import { ArrowDownRight, ArrowUpRight, MapPin } from 'lucide-react'
 import type { Profile } from '../types/portfolio'
+import { FadeUp } from '../components/animations/FadeUp'
 
 interface HeroProps {
     profile: Profile
@@ -22,11 +22,7 @@ export function Hero({ profile }: HeroProps): ReactElement {
                 </header>
 
                 <div className="grid flex-1 items-center gap-14 py-20 lg:grid-cols-[1.35fr_0.65fr] lg:gap-16 lg:py-24">
-                    <motion.div
-                        initial={{ opacity: 0, y: 32 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-                    >
+                    <FadeUp>
                         <p className="mb-7 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-ink/55">
                             <span className="h-px w-8 bg-ink/40" />
                             {profile.role}
@@ -53,14 +49,9 @@ export function Hero({ profile }: HeroProps): ReactElement {
                                 <ArrowDownRight className="size-4" />
                             </a>
                         </div>
-                    </motion.div>
+                    </FadeUp>
 
-                    <motion.aside
-                        initial={{ opacity: 0, x: 24 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ delay: 0.18, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-                        className="relative min-h-72 overflow-hidden bg-surface p-7 text-white sm:p-9"
-                    >
+                    <FadeUp delay={0.18} className="relative min-h-72 overflow-hidden bg-surface p-7 text-white sm:p-9">
                         <div className="absolute right-0 top-0 h-32 w-32 translate-x-1/3 -translate-y-1/3 rounded-full border-[18px] border-accent" />
                         <div className="relative flex h-full flex-col justify-between gap-20">
                             <span className="font-mono text-xs uppercase tracking-[0.2em] text-white/45">01 / Sobre</span>
@@ -74,7 +65,7 @@ export function Hero({ profile }: HeroProps): ReactElement {
                                 </p>
                             </div>
                         </div>
-                    </motion.aside>
+                    </FadeUp>
                 </div>
 
                 <footer className="flex items-end justify-between border-t border-ink/15 pt-5 text-xs font-semibold uppercase tracking-[0.16em] text-ink/45">

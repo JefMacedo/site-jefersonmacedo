@@ -1,6 +1,6 @@
 import type { ReactElement } from 'react'
 import { ArrowUpRight } from 'lucide-react'
-import { motion, type Variants } from 'framer-motion'
+import { FadeUp } from '../components/animations/FadeUp'
 
 interface ContactLink {
     label: string
@@ -14,31 +14,16 @@ const contactLinks: ContactLink[] = [
     { label: 'GitHub', href: 'https://github.com/JefMacedo', external: true },
 ]
 
-const ctaVariants: Variants = {
-    hidden: { opacity: 0, y: 28 },
-    visible: {
-        opacity: 1,
-        y: 0,
-        transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
-    },
-}
-
 export function Footer(): ReactElement {
     return (
         <footer id="contato" className="bg-surface px-6 pb-7 pt-24 text-white sm:px-10 lg:px-16 lg:pb-9 lg:pt-32">
             <div className="mx-auto max-w-7xl">
-                <motion.div
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true, amount: 0.35 }}
-                    variants={ctaVariants}
-                    className="border-t border-white/15 pt-5"
-                >
+                <FadeUp className="border-t border-white/15 pt-5">
                     <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/45">06 / Contato</p>
                     <h2 className="mt-8 max-w-5xl text-[clamp(3.5rem,9vw,9.5rem)] font-extrabold leading-[0.86] tracking-[-0.075em]">
                         Vamos construir algo <span className="text-accent">juntos?</span>
                     </h2>
-                </motion.div>
+                </FadeUp>
 
                 <nav aria-label="Links de contato" className="mt-16 flex flex-col gap-5 border-b border-white/15 pb-16 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-10 sm:gap-y-4">
                     {contactLinks.map((link) => (
