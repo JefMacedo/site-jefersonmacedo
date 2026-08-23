@@ -9,7 +9,7 @@ export interface StaggerContainerProps extends Omit<HTMLMotionProps<'div'>, 'chi
 
 export function StaggerContainer({ children, staggerDelay = 0.16, className, ...props }: StaggerContainerProps): ReactElement {
     const ref = useRef<HTMLDivElement>(null)
-    const isInView = useInView(ref, { once: true, amount: 0.15 })
+    const isInView = useInView(ref, { once: false, amount: 0.15 })
     const shouldReduceMotion = useReducedMotion()
     const variants: Variants = {
         hidden: { opacity: 0 },

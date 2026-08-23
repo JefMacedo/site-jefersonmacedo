@@ -9,7 +9,7 @@ export interface FadeUpProps extends Omit<HTMLMotionProps<'div'>, 'children'> {
 
 export function FadeUp({ children, delay = 0, className, ...props }: FadeUpProps): ReactElement {
     const ref = useRef<HTMLDivElement>(null)
-    const isInView = useInView(ref, { once: true, amount: 0.15 })
+    const isInView = useInView(ref, { once: false, amount: 0.15 })
     const shouldReduceMotion = useReducedMotion()
 
     return (
@@ -18,7 +18,7 @@ export function FadeUp({ children, delay = 0, className, ...props }: FadeUpProps
             {...props}
             className={className}
             initial={{ opacity: 0, y: shouldReduceMotion ? 0 : 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : undefined}
+            animate={{ opacity: isInView ? 1 : 0, y: isInView || shouldReduceMotion ? 0 : 30 }}
             transition={{
                 duration: shouldReduceMotion ? 0.15 : 0.9,
                 delay: shouldReduceMotion ? 0 : delay,
